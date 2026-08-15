@@ -1,0 +1,31 @@
+{
+  "angle_unit": "degree",
+  "angle_unit_source": "user_confirmed_provisional",
+  "entries": [
+    {
+      "batch_id": "339",
+      "ir_path": "../../../../反无比赛赛道一科目一数据(1)/初赛数据/ir_339_class-B_16：18.mp4",
+      "radar_path": "radar_339_class-B_16：18.npz",
+      "raw_label": "class-B",
+      "start_time": null
+    },
+    {
+      "batch_id": "357",
+      "ir_path": "../../../../反无比赛赛道一科目一数据(1)/初赛数据/ir_357_class-A_14：14.mp4",
+      "radar_path": "radar_357_class-A_14：14.npz",
+      "raw_label": "class-A",
+      "start_time": null
+    },
+    {
+      "batch_id": "897",
+      "ir_path": "../../../../反无比赛赛道一科目一数据(1)/初赛数据/ir_897_class-A_10：45.mp4",
+      "radar_path": "radar_897_class-A_10：45.npz",
+      "raw_label": "class-A",
+      "start_time": null
+    }
+  ],
+  "schema_version": "1.0",
+  "warnings": [
+    "ANGLE_UNIT_PROVISIONAL"
+  ]
+}

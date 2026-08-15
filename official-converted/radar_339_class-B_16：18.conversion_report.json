@@ -1,0 +1,15 @@
+{
+  "input_sha256": "a00f57ab82c60b1fe1194beebaa70411b5103d72aa2ce71b542229269866da54",
+  "output_path": "artifacts\\task-14-official\\converted\\radar_339_class-B_16：18.npz",
+  "schema_version": "1.0",
+  "field_mapping": {
+    "batch_id": "批号",
+    "raw_label": "类别",
+    "time": "时间",
+    "angles": "方位角/俯仰角"
+  },
+  "angle_unit": "degree",
+  "angle_unit_source": "user_confirmed_provisional",
+  "row_count": 682,
+  "reused": false
+}
